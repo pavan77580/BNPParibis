@@ -45,7 +45,7 @@ WebDriverManager.firefoxdriver().setup();
 	
 	@AfterMethod
 	public void  tearDown() {
-		
+		System.out.println("pavan is a devotee of hanuman");
 		
 		driver.quit();
 		
