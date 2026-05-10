@@ -47,7 +47,7 @@ WebDriverManager.firefoxdriver().setup();
 	public void  tearDown() {
 		System.out.println("pavan is a devotee of hanuman");
 		System.out.println("jai shree ram");
-		
+		System.out.println("pavan is a devotte of hanuman and gangama");
 		driver.quit();
 		
 		
